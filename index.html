@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pong Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Canvas for game rendering -->
+        <canvas id="gameCanvas" width="960" height="540"></canvas>
+        
+        <!-- Title Screen Overlay -->
+        <div id="title-overlay" class="overlay active">
+            <div class="overlay-content">
+                <h1 class="game-title">PONG</h1>
+                <button id="start-btn" class="game-btn">Start Game</button>
+            </div>
+        </div>
+        
+        <!-- Mode Selection Overlay -->
+        <div id="mode-overlay" class="overlay">
+            <div class="overlay-content">
+                <h2 class="mode-title">Select Game Mode</h2>
+                <button id="single-player-btn" class="game-btn">Single Player (vs AI)</button>
+                <button id="two-player-btn" class="game-btn">Two Player</button>
+                <button id="back-to-title-btn" class="game-btn secondary">Back to Title</button>
+            </div>
+        </div>
+        
+        <!-- Countdown Overlay -->
+        <div id="countdown-overlay" class="overlay">
+            <div class="overlay-content">
+                <div id="countdown-text" class="countdown">3</div>
+            </div>
+        </div>
+        
+        <!-- Pause Overlay -->
+        <div id="pause-overlay" class="overlay">
+            <div class="overlay-content">
+                <h2 class="pause-title">Paused</h2>
+                <button id="resume-btn" class="game-btn">Resume</button>
+                <button id="end-game-btn" class="game-btn">End Game</button>
+            </div>
+        </div>
+        
+        <!-- Game Over Overlay -->
+        <div id="gameover-overlay" class="overlay">
+            <div class="overlay-content">
+                <h2 class="gameover-title">Game Over</h2>
+                <div class="final-score">Final Score: <span id="final-score-text">0 - 0</span></div>
+                <button id="restart-btn" class="game-btn">Restart</button>
+                <button id="main-menu-btn" class="game-btn">Main Menu</button>
+            </div>
+        </div>
+        
+        <!-- Score Display (always visible during gameplay) -->
+        <div id="score-display" class="score-display">
+            <span id="player1-score">0</span>
+            <span id="player2-score">0</span>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html> 
